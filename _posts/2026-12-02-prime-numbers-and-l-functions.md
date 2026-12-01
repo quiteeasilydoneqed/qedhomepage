@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "素数与 L 函数"
-subtitle: "QED, 2026 年 12 月 1 日"
+subtitle: "读黎曼猜想证明之前应知应会的解析数论"
 header-img: "img/post-bg-infinity.jpg"
 header-mask: 0.3
 math: true
