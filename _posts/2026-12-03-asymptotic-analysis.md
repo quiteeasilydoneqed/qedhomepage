@@ -1,13 +1,14 @@
 ---
 layout: post
 title: "渐近分析"
-subtitle: "qed, 2026 年 12 月 2 日"
+subtitle: ""
 header-img: "img/post-bg-infinity.jpg"
 header-mask: 0.3
 math: true
 tags:
   - 分析
   - 渐近分析
+  - 数论
 ---
 
 pdf: <a href="{{ site.baseurl }}/pdf/渐近分析.pdf">渐近分析</a>
